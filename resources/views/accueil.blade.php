@@ -45,7 +45,6 @@
                         <p><strong>Métiers :</strong> {{ $formation['metiers'] }}</p>
                         <p><strong>Programme :</strong> {{ $formation['programme'] }}</p>
                         <p><strong>Projet final :</strong> {{ $formation['projet'] }}</p>
-                        <p><strong>Métiers :</strong> {{ $formation['metiers'] }}</p>
                         <p class="duree">Durée : {{ $formation['duree'] }} après le bac</p>
                     </article>
                 @endforeach
