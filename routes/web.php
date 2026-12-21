@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     $etablissement = [
-        'nom' => 'Institut Mbaye Industries',
+        'nom' => 'Mbaye Industries',
         'slogan' => 'Apprenez un métier du numérique en pratiquant.',
         'presentation' => 'Des projets concrets, des petits groupes et un accompagnement jusqu’à l’insertion professionnelle.',
     ];
